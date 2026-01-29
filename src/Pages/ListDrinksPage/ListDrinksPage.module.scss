@@ -1,0 +1,32 @@
+.root {
+  padding: 0 8px;
+}
+
+.toolbar {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.refetch {
+  margin-left: auto;
+  padding: 4px 14px;
+  font-weight: bold;
+  border-radius: 4px;
+  border: 1px solid #007bff;
+  background: #f8f8f8;
+  color: #007bff;
+  cursor: pointer;
+}
+
+.input {
+  width: 90%;
+  padding: 2px 6px;
+  font-size: 1em;
+}

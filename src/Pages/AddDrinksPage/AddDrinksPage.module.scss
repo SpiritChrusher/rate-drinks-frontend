@@ -1,0 +1,74 @@
+.root {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  margin: auto;
+  min-width: 1000px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  align-items: center;
+}
+
+.input {
+  flex: 2;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #cfd4e6;
+}
+
+.select {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #cfd4e6;
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #d32f2f;
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-start;
+  margin-top: 12px;
+}
+
+.addRowBtn {
+  font-weight: 600;
+  background: #eaf4ff;
+  border: 1px solid #007bff;
+  color: #007bff;
+  border-radius: 6px;
+  padding: 6px 18px;
+  cursor: pointer;
+}
+
+.submitBtn {
+  font-weight: 600;
+  background: linear-gradient(90deg, #3949ab 0%, #1976d2 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 28px;
+  cursor: pointer;
+}
+
+.error {
+  color: #d32f2f;
+  margin-top: 12px;
+}
+
+.success {
+  color: #388e3c;
+  margin-top: 12px;
+}

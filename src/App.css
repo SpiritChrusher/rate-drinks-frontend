@@ -1,3 +1,185 @@
+.logout-btn {
+  position: absolute;
+  top: 24px;
+  right: 32px;
+  padding: 8px 22px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #3949ab 0%, #1976d2 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(26,35,126,0.10);
+  cursor: pointer;
+  z-index: 10;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.logout-btn:hover {
+  background: linear-gradient(90deg, #1976d2 0%, #3949ab 100%);
+  box-shadow: 0 4px 16px rgba(26,35,126,0.16);
+}
+/* AuthForm modern styles */
+.auth-form {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 32px rgba(26,35,126,0.10), 0 1.5px 6px rgba(26,35,126,0.07);
+  max-width: 350px;
+  margin: 40px auto 0 auto;
+  padding: 32px 28px 24px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 18px;
+}
+
+.auth-form h2 {
+  text-align: center;
+  color: #1a237e;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="password"] {
+  padding: 10px 12px;
+  border: 1.5px solid #b3b3e6;
+  border-radius: 7px;
+  font-size: 1.08rem;
+  margin-bottom: 2px;
+  outline: none;
+  transition: border 0.2s;
+}
+.auth-form input:focus {
+  border: 1.5px solid #1976d2;
+}
+
+.auth-form button[type="submit"] {
+  background: linear-gradient(90deg, #3949ab 0%, #1976d2 100%);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 7px;
+  padding: 10px 0;
+  font-size: 1.08rem;
+  margin-top: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.auth-form button[type="submit"]:hover {
+  background: linear-gradient(90deg, #1976d2 0%, #3949ab 100%);
+}
+
+.auth-form .switch-btn {
+  background: none;
+  color: #1976d2;
+  border: none;
+  font-size: 1rem;
+  margin-top: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+  align-self: center;
+}
+.auth-form .switch-btn:hover {
+  color: #0d47a1;
+}
+
+.auth-error {
+  color: #d32f2f;
+  background: #fff0f0;
+  border: 1px solid #ffcdd2;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 1rem;
+  text-align: center;
+  margin-top: 2px;
+}
+/* Modern UI for Drinks Table */
+.clean-bg {
+  background: linear-gradient(135deg, #e0e7ff 0%, #f4f6fa 100%);
+  min-height: 100vh;
+}
+
+.main-content {
+  margin: 0 auto;
+  padding: 48px 16px 32px 16px;
+}
+
+.main-title {
+  font-size: 2.7rem;
+  font-weight: 800;
+  color: #1a237e;
+  margin-bottom: 36px;
+  text-align: center;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px #b3b3e6;
+}
+
+.info-msg {
+  color: #1976d2;
+  font-size: 1.2rem;
+  text-align: center;
+  margin: 32px 0;
+}
+
+.error-msg {
+  color: #d32f2f;
+  font-size: 1.2rem;
+  text-align: center;
+  margin: 32px 0;
+}
+
+.table-container {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 32px rgba(26,35,126,0.10), 0 1.5px 6px rgba(26,35,126,0.07);
+  padding: 32px 18px 24px 18px;
+  margin: 0 auto 40px auto;
+  overflow-x: auto;
+  transition: box-shadow 0.2s;
+}
+.table-container:hover {
+  box-shadow: 0 8px 40px rgba(26,35,126,0.16), 0 2px 8px rgba(26,35,126,0.10);
+}
+
+.drinks-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 1.13rem;
+  color: #222;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.drinks-table th, .drinks-table td {
+  padding: 16px 14px;
+  border-bottom: 1.5px solid #e3e7f1;
+  text-align: left;
+}
+
+.drinks-table th {
+  background: linear-gradient(90deg, #3949ab 0%, #1976d2 100%);
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  border-top: none;
+  border-bottom: 2.5px solid #b3b3e6;
+}
+
+.drinks-table tr:nth-child(even) {
+  background: #f4f6fa;
+}
+
+.drinks-table tr:hover {
+  background: #e3f0ff;
+  transition: background 0.2s;
+}
+
+.drinks-table td {
+  font-size: 1.08rem;
+}
 .App {
   text-align: center;
 }
